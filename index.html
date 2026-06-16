@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance OS — Privacy &amp; Data Use</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+  :root{--g:#067a57;--ink:#1c2024;--mut:#5b6066;--line:#e6e8eb}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fafbfc}
+  .wrap{max-width:720px;margin:0 auto;padding:56px 22px 80px}
+  .logo{width:60px;height:60px;display:block;margin-bottom:22px}
+  h1{font-size:30px;letter-spacing:-.02em;margin:0 0 6px}
+  .sub{color:var(--mut);margin:0 0 34px;font-size:15px}
+  h2{font-size:18px;margin:34px 0 8px;letter-spacing:-.01em}
+  p{margin:0 0 12px}
+  ul{margin:0 0 12px;padding-left:20px}
+  li{margin:4px 0}
+  a{color:var(--g)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-top:18px}
+  .foot{color:var(--mut);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:18px}
+  strong{font-weight:650}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <svg class="logo" viewBox="0 0 64 64" aria-label="Finance OS">
+    <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16c08a"/><stop offset=".6" stop-color="#067a57"/><stop offset="1" stop-color="#045c41"/>
+    </linearGradient></defs>
+    <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#g)"/>
+    <path d="M24 18h18v7H31v7h9v7h-9v10h-7z" fill="#fff"/>
+  </svg>
+  <h1>Finance OS</h1>
+  <p class="sub">A private personal-finance dashboard &middot; Privacy &amp; Data Use</p>
+
+  <p>Finance OS is a private dashboard used by a single individual to view their own personal
+  finances in one place. It is not a commercial product and is not offered to the public.</p>
+
+  <div class="card">
+    <h2>What data we access</h2>
+    <p>Through <strong>Plaid</strong>, and only after the account owner logs in and authorizes it,
+    Finance OS reads — on a strictly <strong>read-only</strong> basis:</p>
+    <ul>
+      <li>Account balances</li>
+      <li>Transaction history</li>
+      <li>Liability details (e.g. credit-card APR, statement and due dates, loan rates)</li>
+    </ul>
+    <p>We never request or use any money-movement, payment, or transfer permission.</p>
+  </div>
+
+  <h2>How the data is used</h2>
+  <p>The data is used solely to display the account owner's own net worth, cash flow, spending,
+  and account details back to them within their private dashboard. It is <strong>never sold,
+  rented, or shared</strong> with any third party, and is not used for advertising or analytics.</p>
+
+  <h2>How it's stored &amp; secured</h2>
+  <ul>
+    <li>The dashboard is self-hosted and reachable only over a private network — it is not exposed to the public internet.</li>
+    <li>Access credentials and tokens are encrypted at rest.</li>
+    <li>Account access can be revoked at any time, which immediately stops all data access.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>For any question about data, privacy, or security practices, contact
+  <a href="mailto:carsonnordmann@gmail.com">carsonnordmann@gmail.com</a>.</p>
+
+  <div class="foot">Finance OS · Personal use · Last updated June 2026</div>
+</div>
+</body>
+</html>
